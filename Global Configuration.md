@@ -5,6 +5,7 @@
 
 
 ## Configuration Pages
+[Image showing the tabs within the application]
 - Source Configuration
 - Validation Configuration
 - Type Configuration
@@ -12,9 +13,11 @@
 - Index Configuration
 - Required Column Configuration
 
-The application will open to the <strong>Source Configuration</strong> page.
+The application initially loads the **Source Configuration** page. \
+Each tab gives user the ability to edit each configuration.
 
 The user can:
 - add/delete rows, as needed.
 - download the configuration file
 - upload a new configuration file
+[Image showing the buttons to add, delete, download, upload]
