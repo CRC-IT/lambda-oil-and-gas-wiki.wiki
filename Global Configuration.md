@@ -5,7 +5,7 @@
 
 
 ## Configuration Pages
-[Image showing the tabs within the application]
+![global config pages](https://github.com/CRC-IT/lambda-oil-and-gas-wiki/blob/main/img/GlobalConfigPages.PNG)
 - Source Configuration
 - Validation Configuration
 - Type Configuration
